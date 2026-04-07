@@ -1,0 +1,53 @@
+# Tokopedia Homepage Clone (SPA)
+
+A simple clone of **Tokopedia Homepage** using *React + Vite + Typescript* and styling with *Tailwind CSS*. This application make as **Single Page Application (SPA)** without routing.
+
+## ✨Main Feature✨
+
+### 🧭 Header
+- Application logo
+- Search bar
+- Icon wishlist, notification, message
+- User store and profile
+- Location information
+
+![alt text](image.png)
+
+### 🏠 Homepage
+-- Category card
+-- Top up & bill section
+-- Shortcut menu
+-- Product list
+
+![alt text](image-1.png)
+
+### ❤️ Wishlist (as Cart)
+- Increase/decrease quantity product
+- Remove product from wishlist
+- Price of product base on quantity
+- The number of items displayed in the header
+- Wishlist managed using Context API
+![alt text](image-2.png)
+
+### ✅ Checkout
+- Display list product you want to check out
+- Displays shopping summary and total
+![alt text](image-3.png)
+
+### 💳 Payment
+- Displays total purchases
+- Option payment method
+![alt text](image-4.png)
+
+## 🧠 Technologies Used
+
+- **React** (Function Components & Hooks)
+- **Vite** (Build Tool)
+- **TypeScript**
+- **Tailwind CSS**
+- **React Icons**
+- **Context API** (Wishlist / Cart & Quantity state)
+- **Dummy API** (Product data source)
+
+
+
